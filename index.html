@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TLP:Black</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 2rem;
+      line-height: 1.6;
+      max-width: 900px;
+    }
+    h1, h2 {
+      color: #111;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+    }
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+    th, td {
+      padding: 0.5rem;
+      text-align: left;
+    }
+    th {
+      background-color: #f2f2f2;
+    }
+    .footer {
+      margin-top: 2rem;
+      font-size: 0.9em;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <h1>TLP:Black</h1>
+
+  <h2>About</h2>
+  <p>
+    <strong>TLP:Black</strong> is an extension of the Traffic Light Protocol (TLP) designed for scenarios where
+    information must remain <em>strictly confined</em> to a curated, invitation-only group of participants. Unlike TLP:Red,
+    which allows any attendee in a session to receive the information, TLP:Black ensures that both <em>attendance</em> and
+    <em>dissemination</em> are tightly controlled.
+  </p>
+
+  <h2>Definition</h2>
+  <p>
+    Information marked as <strong>TLP:Black</strong> is disclosed only to explicitly invited participants. No redistribution is
+    permitted, and access to the discussion or room itself is restricted by invitation. This provides the highest level
+    of confidentiality within the TLP model.
+  </p>
+
+  <h2>Comparison Table</h2>
+  <table>
+    <tr>
+      <th>TLP Category</th>
+      <th>Definition</th>
+      <th>Who Can Receive</th>
+      <th>Dissemination Boundary</th>
+      <th>Access Control Model</th>
+    </tr>
+    <tr>
+      <td>TLP:White</td>
+      <td>Information may be shared freely.</td>
+      <td>Anyone</td>
+      <td>Public / unrestricted</td>
+      <td>Open</td>
+    </tr>
+    <tr>
+      <td>TLP:Green</td>
+      <td>Information may be shared within the community or sector.</td>
+      <td>Trusted community members</td>
+      <td>Community-wide</td>
+      <td>Membership/sector affiliation</td>
+    </tr>
+    <tr>
+      <td>TLP:Amber</td>
+      <td>Information may be shared within the recipient’s organization on a need-to-know basis.</td>
+      <td>Recipient + colleagues with legitimate role</td>
+      <td>Internal to the organization</td>
+      <td>Organization membership</td>
+    </tr>
+    <tr>
+      <td>TLP:Red</td>
+      <td>Information may be shared only with individuals present at the disclosure.</td>
+      <td>All individuals in the room/session</td>
+      <td>Room-bounded (no propagation)</td>
+      <td>Open attendance</td>
+    </tr>
+    <tr>
+      <td><strong>TLP:Black</strong></td>
+      <td>Information may be shared strictly within an invitation-only group. No redistribution permitted.</td>
+      <td>Only explicitly invited participants</td>
+      <td>Invite-only circle</td>
+      <td>Curated attendance</td>
+    </tr>
+  </table>
+
+  <h2>Use Cases</h2>
+  <ul>
+    <li>Closed-door incident coordination between select CSIRTs.</li>
+    <li>Briefings with law enforcement or regulators under strict confidentiality.</li>
+    <li>Pre-release vulnerability disclosures shared with vetted experts.</li>
+    <li>Executive-level strategy sessions requiring absolute trust.</li>
+  </ul>
+
+  <div class="footer">
+    <p><strong>References:</strong></p>
+    <ol>
+      <li>FIRST. (2022). <em>Traffic Light Protocol (TLP) v2.0</em>. <a href="https://www.first.org/tlp/">https://www.first.org/tlp/</a></li>
+      <li>TF-CSIRT. (n.d.). <em>Information sharing principles</em>. <a href="https://www.trustedintroducer.org/">https://www.trustedintroducer.org/</a></li>
+      <li>FS-ISAC. (2019). <em>Member information handling guidelines</em>. <a href="https://www.fsisac.com/">https://www.fsisac.com/</a></li>
+      <li>ENISA. (2017). <em>Information Sharing and Analysis Centers (ISACs) - Cooperative models</em>. <a href="https://www.enisa.europa.eu/">https://www.enisa.europa.eu/</a></li>
+    </ol>
+  </div>
+</body>
+</html>
